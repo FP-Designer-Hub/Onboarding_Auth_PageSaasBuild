@@ -1,0 +1,17 @@
+DEBUG determined hostname: "FPE-LAP-354.local"
+DEBUG determined working directory: "/Users/aashwinbhadauria/Downloads/Porify_inc/Saas_Inboard_App"
+DEBUG determined config directory: "/Users/aashwinbhadauria/Downloads/Porify_inc/Saas_Inboard_App/.fly_config"
+DEBUG ensured config directory exists.
+DEBUG ensured config directory perms.
+DEBUG cache loaded.
+DEBUG config initialized.
+DEBUG started querying for new release
+DEBUG querying for release resulted to v0.4.3
+DEBUG started querying for statuspage incidents
+DEBUG client initialized.
+DEBUG no app config found at /Users/aashwinbhadauria/Downloads/Porify_inc/Saas_Inboard_App/fly.toml; skipped.
+DEBUG no app config found at /Users/aashwinbhadauria/Downloads/Porify_inc/Saas_Inboard_App/fly.json; skipped.
+DEBUG no app config found at /Users/aashwinbhadauria/Downloads/Porify_inc/Saas_Inboard_App/fly.yaml; skipped.
+DEBUG Starting task manager
+DEBUG Task manager done
+DEBUG failed querying for Statuspage incidents: Get "https://incidents.flyio.net/v1/incidents": context canceled
